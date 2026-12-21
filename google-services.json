@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "484442658157",
+    "project_id": "manga-app-738e9",
+    "storage_bucket": "manga-app-738e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484442658157:android:81e6f70cf331dda86a7664",
+        "android_client_info": {
+          "package_name": "com.mangaapp.manga_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "484442658157-67qkb361qh6ml1oq7p57l1lg5qm34j94.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mangaapp.manga_app",
+            "certificate_hash": "093b42047116c0a9cc28995c5070a1a02d116156"
+          }
+        },
+        {
+          "client_id": "484442658157-52t09p6qsfe2pusoq80b3q8glo39sh5a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOWT8U2tiPTPP3GuFZhAIWJ31_D2YZGHc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "484442658157-52t09p6qsfe2pusoq80b3q8glo39sh5a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
